@@ -7,5 +7,7 @@ The zip file must be extracted so that the csv files can be read
 
 go through the jupyter notebook sequentially
 
-## Author
-James Cameron, 2023
+## Author and Acknowledgements
+Created by James Cameron in 2023
+
+Data was obtained from the Brisbane City Council's website
